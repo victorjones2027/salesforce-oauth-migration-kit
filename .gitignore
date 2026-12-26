@@ -1,0 +1,30 @@
+# Local private outreach data - NEVER commit to GitHub
+docs/outreach-targets.md
+docs/outreach-*.md
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Build, reports, and logs
+node_modules/
+dist/
+out/
+reports/
+coverage/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

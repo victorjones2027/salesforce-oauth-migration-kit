@@ -1,0 +1,44 @@
+{
+  "name": "salesforce-oauth-migration-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 22 TypeScript offline auditor and starter scaffold generator for Salesforce OAuth 2.0 Username-Password / User-Agent Flow (2027-02-20) and SOAP API login() (2027-01-31 / Summer '27) retirements.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "bin": {
+    "sf-oauth-migrate": "./bin/sf-oauth-migrate.mjs"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./scanner": "./src/scanner.ts",
+    "./redact": "./src/redact.ts",
+    "./reporter": "./src/reporter.ts",
+    "./scaffold": "./src/scaffold.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "cli": "node --experimental-strip-types src/cli.ts",
+    "scan": "node --experimental-strip-types src/cli.ts scan",
+    "scaffold": "node --experimental-strip-types src/cli.ts scaffold"
+  },
+  "keywords": [
+    "salesforce",
+    "oauth2",
+    "jwt-bearer",
+    "client-credentials",
+    "external-client-app",
+    "soap-login",
+    "migration",
+    "static-audit",
+    "zero-dependency",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/victorjones2027/salesforce-oauth-migration-kit.git"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
