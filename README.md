@@ -105,7 +105,15 @@ Pre-generated zero-secret templates are checked directly into [`templates/`](tem
 
 ## Async Migration Service
 
-Need a tested, fixed-price async PR migrating your repository off retiring Salesforce OAuth 2.0 Password / User-Agent flows (zero meetings, zero real Salesforce credentials or org access ever requested)? Email `victorjones2027@gmail.com` with your repo link.
+Need a tested, fixed-price async PR migrating your repository off retiring Salesforce OAuth 2.0 Password / User-Agent flows (zero meetings, zero real Salesforce credentials or org access ever requested)?
+
+| Package | Price (USD) | Turnaround | Checkout |
+| --- | --- | --- | --- |
+| **Production Setup Pack & Priority Support** — checklist, config review & same-day async Q&A | **$49** | Same day | [Pay via Creem →](https://www.creem.io/product/prod_wruZuMHHoLCgZgMmSAb58) |
+| **Done-For-You Migration Sprint (Async PR)** — drop-in adapter wiring, tests & rollback runbook | **$149** | 72h | [Pay via Creem →](https://www.creem.io/product/prod_5aRRJnZCU4jIUqDwNRQKH) |
+
+- **Payment methods (USD fiat only):** Creem Instant Checkout (cards / Apple Pay / Google Pay) · PayPal · Payoneer · Upwork Direct Contracts.
+- **After checkout / custom quotes:** Email `victorjones2027@gmail.com` with your order email + repo link.
 
 ## License
 
