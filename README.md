@@ -103,4 +103,10 @@ Pre-generated zero-secret templates are checked directly into [`templates/`](tem
 
 ## License
 
+## Async Migration Service
+
+Need a tested, fixed-price async PR migrating your repository off retiring Salesforce OAuth 2.0 Password / User-Agent flows (zero meetings, zero real Salesforce credentials or org access ever requested)? Email `victorjones2027@gmail.com` with your repo link.
+
+## License
+
 MIT © 2026 Victor Jones
